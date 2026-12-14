@@ -1,4 +1,6 @@
-# ChronoGraph – Temporal GraphRAG for Enterprise Forensics
+# ChronoGraph-AI
+
+### Temporal GraphRAG for Enterprise Forensic Intelligence
 
 Infotact Solutions · Batch 23 · Advanced Generative AI Engineering · Month 2
 
@@ -15,6 +17,13 @@ Why did the fictional Atlas team switch from AWS to GCP in 2023? A useful answer
 3. backend/graph stores timestamped nodes and relationships in Neo4j. backend/retrieval uses LangChain to select parameterized, read-only Cypher queries.
 4. backend/agents coordinates retrieval and community summaries. backend/services adapts model providers. GPT-4o synthesizes cited answers from approved synthetic evidence.
 5. backend/api streams responses over WebSockets to a Next.js, React and Tailwind client. React Flow displays the subgraph alongside the timeline.
+
+## Get the project
+
+```sh
+git clone https://github.com/shivaalle7/ChronoGraph-AI.git
+cd ChronoGraph-AI
+```
 
 ## Run the fixture checks
 
