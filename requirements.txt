@@ -1,0 +1,1 @@
+# Fixture tests use the standard library. Pin graph and model clients when implemented. Isolate Airflow dependencies in its worker image.

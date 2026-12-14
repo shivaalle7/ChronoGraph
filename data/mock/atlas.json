@@ -1,0 +1,5 @@
+[
+  {"id":"S1","source":"slack","time":"2023-01-10T09:00:00Z","actor":"Dev A","text":"I propose moving Atlas from AWS to GCP to simplify analytics."},
+  {"id":"J1","source":"jira","time":"2023-02-08T10:00:00Z","actor":"Dev B","text":"Test rollback before the Atlas cutover. Downtime is a risk."},
+  {"id":"G1","source":"github","time":"2023-03-21T11:00:00Z","actor":"Dev A","text":"Merged PR moving the Atlas analytics worker to GCP."}
+]
