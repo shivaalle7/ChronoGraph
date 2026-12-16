@@ -4,7 +4,7 @@
 
 Infotact Solutions · Batch 23 · Advanced Generative AI Engineering · Month 2
 
-**Scaffold.** Only the synthetic fixture and its validation tests run today. Ingestion, graph queries, generation and the UI are planned.
+**Scaffold.** The Atlas fixture and [validated Python contracts](docs/evidence.md) run locally. Ingestion, graph queries, generation and the UI are planned.
 
 ## Investigation
 
@@ -25,9 +25,9 @@ git clone https://github.com/shivaalle7/ChronoGraph-AI.git
 cd ChronoGraph-AI
 ```
 
-## Run the fixture checks
+## Run the contract and fixture checks
 
-From the repository root with Python 3.11 or later, run
+From the repository root with Python 3.11 or later, install dependencies with `python -m pip install -r requirements.txt` and run
 `python -m unittest discover -s tests -v`. No credentials or external services are needed.
 
 See [weekly issues and milestones](docs/plan.md), [evidence contract](docs/evidence.md) and [contribution workflow](CONTRIBUTING.md).
